@@ -21,6 +21,8 @@ jobs:
           - os: macos-latest
             python: "3.14"
     runs-on: ${{ matrix.os }}
+    env:
+      PYTHONPATH: src  # the tests and the benchmark run from the source tree
     defaults:
       run:
         shell: bash

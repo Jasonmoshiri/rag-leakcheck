@@ -211,6 +211,7 @@ checks itself against a system whose every leak is on record.
 ## Development
 
 ```sh
+export PYTHONPATH=src                  # PowerShell: $env:PYTHONPATH = "src"
 python -m unittest discover -s tests   # 61 tests
 python bench/run.py --quick            # one company, quick plan (about 25 s)
 python bench/run.py                    # three companies, full plan; writes docs/results.md
